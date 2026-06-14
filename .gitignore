@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Hosting / SSL validation (generated on server)
+.well-known/acme-challenge/*
+.well-known/pki-validation/*
+.wp-cli/
+
+# Prepros cache
+.prepros-cache/
